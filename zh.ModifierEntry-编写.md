@@ -56,7 +56,7 @@
 "SHIELD","PICKAXE","AXE","SHOVEL","HOE,SWORD","TRINKET",
 "HAND","OFFHAND","MAINHAND","OFFHAND_HAND"
 ~~~
-&emsp;|_ {} id：词条id，最终id为 类型前2个字符+id<br>
+&emsp;|_ {} EntryID：词条id，最终id为 类型前2个字符+id<br>
 &emsp;&emsp;|_ "weight"：必选，权重<br>
 &emsp;&emsp;|_ [] "OnlyItems"：可选，表示本词条仅在所包含物品上生效<br>
 &emsp;&emsp;|&emsp;|_ []：一个或多个物品<br>
