@@ -3,13 +3,13 @@
 &emsp;|_ {} id：套装id<br>
 &emsp;&emsp;|_ {}<br>
 &emsp;&emsp;&emsp;|_ {} name：套装名<br>
-&emsp;&emsp;&emsp;&emsp;|_ {} "effects"<br>
+&emsp;&emsp;&emsp;&emsp;|_ {} "effects"：可选，药水效果组<br>
 &emsp;&emsp;&emsp;&emsp;|&emsp;|_ {}<br>
-&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ {} effect<br>
-&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;|_ "level"<br>
-&emsp;&emsp;&emsp;&emsp;|_ {} "attrGethers"<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;|_ {}<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ {} EntryId <br>
+&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ {} effect：药水效果命名空间id<br>
+&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;|_ "level"：药水效果等级<br>
+&emsp;&emsp;&emsp;&emsp;|_ {} "attrGethers"：属性词条组<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;|_ {}：一个或多个属性词条<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ {} EntryId：属性词条id<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "autoUUID"<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ [] "OnlyItems"：可选<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;|_ []：一个或多个物品<br>
