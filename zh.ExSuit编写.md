@@ -1,3 +1,4 @@
 ### Json格式
-{}
-&emsp;|_
+{}：根标签
+&emsp;|_ {} id：套装id
+&emsp;
