@@ -58,3 +58,30 @@
 "add","multiply","multiply_base","multiply_total", 
 "mainhand","offhand","head","chest","legs","feet"
 ~~~
+# 示例
+~~~
+{
+  "type": "ARMOR",
+  "Example": {
+    "weight": 2,
+    "OnlyItems": [
+      "minecraft:iron_boots"
+    ],
+    "isRandom": true,
+    "RandomNum": 3,
+    "attrGethers": {
+     "minecraft:generic.armor_toughness": {
+        "weight": 0,
+        "value": 2,
+        "uuid": "123e4567-e89b-12d3-a456-426614174002",
+        "modifierName": "ExampleAttributesModifier",
+        "slot": "auto",
+        "isAutoEquipmentSlot": true,
+        "autoUUID": true,
+        "autoName": true,
+        "operation": "add"
+      }
+    }
+  }
+}
+~~~
