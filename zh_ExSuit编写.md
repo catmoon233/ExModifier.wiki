@@ -37,7 +37,7 @@
 ~~~
 {
   "type": "ALL",
-  "W-fire1": {
+  "Example": {
     "1": {
       "effect": {
         "apotheosis:knowledge": {
@@ -45,7 +45,7 @@
         }
       },
       "attrGethers": {
-      "minecraft:generic.max_health": {
+         "minecraft:generic.max_health": {
           "autoUUID": true,
           "OnlyItems": [
             "minecraft:iron_sword"
@@ -55,7 +55,7 @@
           ],
           "value": 10,
           "uuid": "1103e4567-e89b-110d3-a456-41066141740010",
-          "modifierName": "CustomAttributesModifier",
+          "modifierName": "Example",
           "operation": "add"
         }
       }
