@@ -1,8 +1,8 @@
 ### Json格式
 {}：根标签<br>
 &emsp;|_ {} id：套装id<br>
-&emsp;&emsp;|_ {}<br>
-&emsp;&emsp;&emsp;|_ {} name：套装名<br>
+&emsp;&emsp;|_ {} 不同件套时生效<br>
+&emsp;&emsp;&emsp;|_ {} SuitNumber：身上有 本项 件套时生效，使用整数，范围1～4<br>
 &emsp;&emsp;&emsp;&emsp;|_ {} "effects"：可选，药水效果组<br>
 &emsp;&emsp;&emsp;&emsp;|&emsp;|_ {}：一个或多个药水效果<br>
 &emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ {} effect：药水效果命名空间id<br>
