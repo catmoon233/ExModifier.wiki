@@ -1,5 +1,13 @@
 ### Json格式
 {}：根标签<br>
+&emsp;|_ "type"：类型，可选项：
+~~~
+"ALL","UNKNOWN","ATTACKABLE","ARMOR","WEAPON",
+"HELMET","CHESTPLATE","LEGGINGS","BOOTS","RANGED","MISC",
+"FISHING_ROD","TRIDENT","CROSSBOW","BOW",
+"SHIELD","PICKAXE","AXE","SHOVEL","HOE,SWORD","TRINKET",
+"HAND","OFFHAND","MAINHAND","OFFHAND_HAND"
+~~~
 &emsp;|_ {} id：套装id<br>
 &emsp;&emsp;|_ {} 不同件套时生效<br>
 &emsp;&emsp;&emsp;|_ {} SuitNumber：身上有 本项 件套时生效，使用整数，范围1～4<br>
