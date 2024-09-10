@@ -1,4 +1,4 @@
-### Json格式
+# Json格式
 {}：根标签<br>
 &emsp;|_ "type"：类型，可选项：
 ~~~
@@ -33,7 +33,7 @@
 "add","multiply","multiply_base","multiply_total", 
 "mainhand","offhand","head","chest","legs","feet"
 ~~~
-### 示例
+# 示例
 ~~~
 {
   "type": "ALL",
