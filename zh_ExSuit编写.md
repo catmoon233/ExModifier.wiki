@@ -33,3 +33,33 @@
 "add","multiply","multiply_base","multiply_total", 
 "mainhand","offhand","head","chest","legs","feet"
 ~~~
+### 示例
+~~~
+{
+  "type": "ALL",
+  "W-fire1": {
+    "1": {
+      "effect": {
+        "apotheosis:knowledge": {
+          "level": 1
+        }
+      },
+      "attrGethers": {
+      "minecraft:generic.max_health": {
+          "autoUUID": true,
+          "OnlyItems": [
+            "minecraft:iron_sword"
+          ],
+          "OnlySlots": [
+            "mainhand"
+          ],
+          "value": 10,
+          "uuid": "1103e4567-e89b-110d3-a456-41066141740010",
+          "modifierName": "CustomAttributesModifier",
+          "operation": "add"
+        }
+      }
+    }
+  }
+}
+~~~
