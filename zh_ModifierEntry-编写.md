@@ -45,7 +45,7 @@
 &emsp;&emsp;|_ "RandomNum"：可选，随机属性数，默认为全部<br>
 &emsp;&emsp;|_ {} "attrGethers"：属性组<br>
 &emsp;&emsp;&emsp;|_ {}：一个或多个属性<br>
-&emsp;&emsp;&emsp;&emsp;|_ {} id：必选，属性id，[所有属性](https://minecraft.fandom.com/zh/wiki/属性)<br>
+&emsp;&emsp;&emsp;&emsp;|_ {} AttributeId：属性id，[所有属性](https://minecraft.fandom.com/zh/wiki/属性)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;|_ "value"：必选，属性值<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;|_ "uuid"：可选，UUID<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;|_ "modifierName"：可选，属性名，"uuid"为空时建议本项为空，避免uuid重复<br>
