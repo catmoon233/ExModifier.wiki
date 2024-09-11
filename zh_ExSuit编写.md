@@ -17,7 +17,7 @@
 &emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;|_ "level"：药水效果等级<br>
 &emsp;&emsp;&emsp;&emsp;|_ {} "attrGethers"：属性组<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;|_ {}：一个或多个属性<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ {} EntryId：属性id，[所有属性](https://minecraft.fandom.com/zh/wiki/属性)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ {} AttributeId：属性id，[所有属性](https://minecraft.fandom.com/zh/wiki/属性)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "autoUUID"：可选，"uuid"为空时为true，本项根据"modifierName"生成uuid<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ [] "OnlyItems"：可选，表示本词条仅在所包含物品上生效<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;|_ []：一个或多个物品<br>
