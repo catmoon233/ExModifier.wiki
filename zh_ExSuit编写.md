@@ -8,7 +8,7 @@
 "SHIELD","PICKAXE","AXE","SHOVEL","HOE,SWORD","TRINKET",
 "HAND","OFFHAND","MAINHAND","OFFHAND_HAND"
 ~~~
-&emsp;|_ {} id：套装id<br>
+&emsp;|_ {} id：套装id，套装id要与对应词条id一样才会生效<br>
 &emsp;&emsp;|_ {} 不同件套时生效<br>
 &emsp;&emsp;&emsp;|_ {} SuitNumber：身上有 本项 件套时生效，使用整数，范围1～4<br>
 &emsp;&emsp;&emsp;&emsp;|_ {} "effects"：可选，药水效果组<br>
