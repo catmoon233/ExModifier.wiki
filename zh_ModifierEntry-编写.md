@@ -87,5 +87,3 @@
 ~~~
 # 配置文件位置
 放在 游戏根目录/config/exmo/modifier
-# 所有Attribute
-![](https://github.com/catmoon233/ExModifier/blob/main/Attributes.png)
