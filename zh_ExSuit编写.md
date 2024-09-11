@@ -64,5 +64,3 @@
   }
 }
 ~~~
-# 所有Attribute
-![](https://github.com/catmoon233/ExModifier/blob/main/Attributes.png)
