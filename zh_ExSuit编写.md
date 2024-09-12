@@ -26,8 +26,7 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;|_ [] <br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ slot<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "value"：属性值<br>
-&emsp;&emsp;&emsp;&emsp;&emsp
-;&emsp;&emsp;|_ "uuid"：可选，uuid<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "uuid"：可选，uuid<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "modifierName"：可选，属性名，"uuid"为空时建议本项为空，避免uuid重复<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "operation"：属性操作符，可选项有:
 ~~~
