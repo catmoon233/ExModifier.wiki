@@ -1,5 +1,5 @@
 # 文件格式
-`.minecraft<br />
+.minecraft<br />
 -config
 --exmo
 ---modifier
@@ -7,4 +7,4 @@
 ---suit/\n
 -----套装配置文件.json(命名没有格式)
 ---Exmodifier.json(mod主配置文件)
----WashingMaterials.json(洗练材料配置文件)`
+---WashingMaterials.json(洗练材料配置文件)
