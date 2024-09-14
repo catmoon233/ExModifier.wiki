@@ -1,4 +1,4 @@
-文件格式\n
+文件格式/n
 .minecraft/\n
 -config/\n
 --exmo/\n
