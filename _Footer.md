@@ -1,5 +1,5 @@
 # 文件格式
-`.minecraft
+`.minecraft<br />
 -config
 --exmo
 ---modifier
