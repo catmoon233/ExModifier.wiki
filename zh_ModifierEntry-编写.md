@@ -85,5 +85,3 @@
   }
 }
 ~~~
-# 配置文件位置
-放在 游戏根目录/config/exmo/modifier
