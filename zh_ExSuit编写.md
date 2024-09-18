@@ -16,8 +16,8 @@
 &emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ {} effect：药水效果命名空间id<br>
 &emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;|_ "level"：药水效果等级<br>
 &emsp;&emsp;&emsp;&emsp;|_ [] "commands"：可选，命令组，每tick执行一次<br>
-&emsp;&emsp;&emsp;&emsp;|&emsp;|_ []：一条或多条命令
-&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ "command"：命令<br>
+&emsp;&emsp;&emsp;&emsp;|&emsp;|_ []：一条或多条命令<br>
+&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ command：命令<br>
 &emsp;&emsp;&emsp;&emsp;|_ {} "attrGethers"：属性组<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;|_ {}：一个或多个属性<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ {} AttributeId：属性命名空间id<br>
