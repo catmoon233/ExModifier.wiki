@@ -33,7 +33,7 @@
 &emsp;|_ {} EntryID：词条id，最终id为 类型前2个字符+id<br>
 &emsp;&emsp;|_ "weight"：必选，权重<br>
 &emsp;&emsp;|_ "OnlyHasThisEntry"：可选，拥有本词条时无法再拥有其它词条<br>
-&emsp;&emsp;|_ "cantSelect"
+&emsp;&emsp;|_ "cantSelect"：可选，本词条无法被选中
 &emsp;&emsp;|_ [] "OnlyItems"：可选，表示本词条仅在所包含物品上生效<br>
 &emsp;&emsp;|&emsp;|_ []：一个或多个物品<br>
 &emsp;&emsp;|&emsp;&emsp;|_ item：物品命名空间id<br>
