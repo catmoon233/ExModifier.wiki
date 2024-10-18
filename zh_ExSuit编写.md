@@ -24,6 +24,12 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;|_ {}：一个或多个属性<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ {} AttributeId：属性命名空间id<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "autoUUID"：可选，"uuid"为空时为true，本项根据"modifierName"生成uuid<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "isRandom"：可选，是否随机值<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "minValue"：可选，随机最小值<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ "maxValue"：可选，随机最大值<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ [] "mayValues"：可能值组<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ []：一个或多个可能值<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ mayValue：可能值<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|_ [] "OnlyItems"：可选，表示本词条仅在所包含物品上生效<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;|_ []：一个或多个物品<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;|_ item：物品命名空间id<br>
